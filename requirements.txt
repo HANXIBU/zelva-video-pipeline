@@ -1,0 +1,6 @@
+# Local Python dependencies for run_zelva_pipeline.py and gcp_audio/.
+# The FLUX 3 model itself runs on Modal (its image pins torch/diffusers);
+# FFmpeg/ffprobe and Node + Remotion are separate system requirements.
+modal
+google-cloud-speech
+google-cloud-texttospeech

@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.2",
+  "channel_style": "ZelvaStudio_V2_2_French_Graphic_Novel_Adult_Indie_Animation",
+  "aspect_ratio": "9:16",
+  "default_image_backend": "modal_flux3",
+  "default_image_model": "black-forest-labs/flux-3-image-klein",
+  "modal_app_name": "flux3-klein-image",
+  "i2v_workflow": "manual_chrome_flow_ui",
+  "ref_dir": "assets/style-refs",
+  "prompt_prefix": "Still frame from a stylized adult indie animated film, edgy French graphic novel ligne claire illustration aesthetic with razor-sharp angular geometry. Crisp slightly rough hand-drawn black dip-pen ink outlines, vibrant high-saturation flat graphic cel-shaded color blocking with crisp minimal hard shadows, luminous coral-peach skin tones with vivid coral-pink editorial blush across cheeks and nose, high-contrast vivid crimson red, sunny golden yellow, emerald green, and electric cobalt blue palette, cinematic three-layer depth composition (softly blurred foreground framing elements, razor-sharp vibrant midground subject, atmospheric painterly background with dramatic warm coral-orange volumetric Tyndall sunbeams slicing through deep cobalt-blue shadows), vertical 9:16 cinematic framing.",
+  "female_lead_aesthetic": "Breathtakingly glamorous, poised, cool-eyed ancient heroine with long angular fashion-editorial hourglass curves, alluring half-lidded fox-like eyes, intense coral-pink cheek and nose blush, glossy crimson lips, jet-black waist-length straight hair with blunt bangs and ornate golden hairpins, sleek form-fitting off-shoulder high-slit crimson silk hanfu with golden phoenix embroidery and bright sunny yellow waist sash, confident sultry poise (US platform safe, zero explicit nudity).",
+  "negative_prompt": "muddy dark shadows, heavy cross-hatching, dark noir gloom, desaturated muddy tones, heavy dark vignette, children's storybook style, cute rounded toy proportions, chibi, clip art, vector mascot, glossy plastic 3D render, photorealistic, anime moe style, watermark, readable text, distorted hands",
+  "forbidden_prompt_tokens": [
+    "character sheet",
+    "cartoon",
+    "caricature",
+    "Disney",
+    "Pixar",
+    "Moebius",
+    "Samurai Jack"
+  ],
+  "empty_shot_suffix": "empty architectural scene, no people, no figures, zero characters",
+  "palette": {
+    "ink_outline": "#1A1622",
+    "electric_cobalt": "#1E5BFF",
+    "vivid_crimson": "#FF4742",
+    "emerald_green": "#12B886",
+    "coral_peach_skin": "#FFBE98",
+    "coral_blush": "#FF5E7E",
+    "sunny_yellow": "#FFE21A",
+    "tyndall_beam": "#FF9E64"
+  },
+  "color_grade_filter": "eq=saturation=1.18:contrast=1.06:brightness=0.03",
+  "default_narrator_voice": "en-US-Chirp3-HD-Charon",
+  "recommended_manual_i2v": {
+    "model": "Omni 1.2 Flash",
+    "resolution": "720p + 0-credit 1080p Upscale",
+    "pricing_note": "3 credits/sec at 720p; pick exact rounded-up integer duration (3-5s) in Flow web UI"
+  }
+}
